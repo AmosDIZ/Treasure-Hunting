@@ -1,0 +1,4 @@
+agent,success_rate,avg_steps_to_goal,avg_reward
+q_learning,1.000,18.00,8.300
+random,0.000,inf,-43.226
+greedy_manhattan,0.105,20.24,-175.142
